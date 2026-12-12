@@ -1,0 +1,3 @@
+- name: Enable unattended security updates
+  ansible.builtin.import_role:
+    name: nycmesh.common.unattended_upgrades
